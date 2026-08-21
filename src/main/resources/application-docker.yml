@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/interview_scheduler
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
